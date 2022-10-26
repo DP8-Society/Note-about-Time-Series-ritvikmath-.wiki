@@ -16,8 +16,8 @@ affect to each other
 
 ![image](https://user-images.githubusercontent.com/109273484/197997690-75c02684-4ac9-413a-abe2-e158bc2fed50.png)
 
-#then，define ACF（same with CORR() ）:
+## then，define ACF（same with CORR() ）:
 
 * the ACF（corr） between  St-2 and St is going to made of two pices （two way to get there）
 
-# then， define PACF
+## then， define PACF
