@@ -2,7 +2,7 @@ ref：https://www.youtube.com/watch?v=DeORzP0go5I&list=PLvcbYUQ5t0UHOLnBzl46_Q6Q
 
 ![image](https://user-images.githubusercontent.com/109273484/197994868-14716d69-80d7-4ff1-895b-7a998cace60e.png)
 
-fish price
+### Predict fish price
 1. St = avg price this m
 2. st-1 = avg price last m
 3. St-2 = avg price 2 m prior
@@ -10,4 +10,12 @@ fish price
 .
 .
 .
+affect to each other
+> * direct effect ： eg- J to M
+> * indirect effect  eg- J to F to M
+
+![image](https://user-images.githubusercontent.com/109273484/197997690-75c02684-4ac9-413a-abe2-e158bc2fed50.png)
+
+
+
 
