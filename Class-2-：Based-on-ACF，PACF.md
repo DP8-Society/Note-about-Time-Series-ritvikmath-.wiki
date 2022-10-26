@@ -11,11 +11,12 @@ ref：https://www.youtube.com/watch?v=DeORzP0go5I&list=PLvcbYUQ5t0UHOLnBzl46_Q6Q
 .
 .
 affect to each other
-> * direct effect ： eg- J to M
-> * indirect effect  eg- J to F to M
+> * direct effect ：   eg- J to M
+> * indirect effect：  eg- J to F to M
 
 ![image](https://user-images.githubusercontent.com/109273484/197997690-75c02684-4ac9-413a-abe2-e158bc2fed50.png)
 
+then， define ACF（same with CORR() ）:
 
-
+* the corr between  St-2 and St is going to made of two pices （two way to get there）
 
