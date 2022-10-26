@@ -18,6 +18,14 @@ affect to each other
 
 ## then，define ACF（same with CORR() ）:
 
-* the ACF（corr） between  St-2 and St is going to made of two pices （two way to get there）
+* the ACF（corr） between  St-2 and St is going to made of two pices （two way to get there， compose by directly path and indirectly path ）
 
-## then， define PACF
+## then， define PACF：
+
+![image](https://user-images.githubusercontent.com/109273484/198000776-618e8ac0-98e0-4930-99ad-2b092cb53381.png)
+
+* For the PACF, we only care directly effect， "because we wanna see whether the price 2 periods ago is a good predictor to today’s price"
+> >  on the other hand， though ACF， it may look like a good predictor, because high PERARSON ， may only because indirect effect， but directly effect no coor.
+
+> > > that's why PACF is so Imp， PACF taking off all of those indirect away
+
