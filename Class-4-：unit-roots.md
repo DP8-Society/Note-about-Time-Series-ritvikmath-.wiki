@@ -15,12 +15,13 @@
 1. 
 ![image](https://user-images.githubusercontent.com/109273484/198218335-44932452-cf8b-46b2-82c7-8e3c85e6db58.png)
 
--1<φPhi<1 , is stationary
+> -1<φPhi<1 , is stationary
+
 
 2.
 ![image](https://user-images.githubusercontent.com/109273484/198218543-51e7d7ad-6738-415e-9023-4fe6fa1d875e.png)
 
-φPhi>1 is not stationary
+> φPhi>1 is not stationary
 
 
 
