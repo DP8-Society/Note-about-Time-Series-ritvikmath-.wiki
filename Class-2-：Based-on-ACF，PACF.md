@@ -19,6 +19,7 @@ affect to each other
 ## then，define ACF（same with CORR() ）:
 
 * the ACF（corr） between  St-2 and St is going to made of two pices （two way to get there， compose by directly path and indirectly path ）
+> to find ACF use PEARSON 
 
 ## Then， define PACF：
 
