@@ -20,7 +20,7 @@ affect to each other
 
 * the ACF（corr） between  St-2 and St is going to made of two pices （two way to get there， compose by directly path and indirectly path ）
 
-## then， define PACF：
+## Then， define PACF：
 
 ![image](https://user-images.githubusercontent.com/109273484/198000776-618e8ac0-98e0-4930-99ad-2b092cb53381.png)
 
@@ -28,4 +28,12 @@ affect to each other
 > >  on the other hand， though ACF， it may look like a good predictor, because high PERARSON ， may only because indirect effect， but directly effect no coor.
 
 > > > that's why PACF is so Imp， PACF taking off all of those indirect away
+
+### creating a regression to find PACF：
+
+![image](https://user-images.githubusercontent.com/109273484/198183686-709e377d-d8d8-4cd7-a8ae-6ca518a203c3.png)
+K=2  equal  lag 2
+
+> in this regression，  every directly effect stack together
+
 
