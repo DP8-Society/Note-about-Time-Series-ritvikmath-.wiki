@@ -31,5 +31,8 @@
 
 >  φPhi = 1  have unit root is not stationary
 
+###  how do we make this AR1 model stationary？ - **first difference**
+
+![image](https://user-images.githubusercontent.com/109273484/198221832-a4d05a2e-f1d8-4786-a316-e97d1bf61303.png)
 
 
