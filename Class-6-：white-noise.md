@@ -31,5 +31,7 @@ we predict a model ， we try to use ML model fit part "signal" ， and if we co
 > > ![image](https://user-images.githubusercontent.com/109273484/198274809-96aa6770-345e-4833-afff-c00f42d08668.png)
 
 3. lag chart （ACF） all should within error band ， near to zero
+> ![image](https://user-images.githubusercontent.com/109273484/198275442-35c8f272-5812-45d0-921a-552d72942c97.png)
+
 
 
