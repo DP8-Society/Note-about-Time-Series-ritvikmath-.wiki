@@ -17,7 +17,7 @@ if series white noise，we cannot have done better because **white noise is not 
 
 ![image](https://user-images.githubusercontent.com/109273484/198272761-f7eab796-c17b-4079-9aeb-1fdfc363610b.png)
 
-we predict a model ， we try to use ML model fit part "signal" ， and if we could prove our "noise"(resigial) are or colse to white noise, then this's a great model
+we predict a model ， we try to use ML model fit part "signal" ， and if we could prove our "noise"(resigial) **are** or colse to white noise, then this's a great model
 
 
 
