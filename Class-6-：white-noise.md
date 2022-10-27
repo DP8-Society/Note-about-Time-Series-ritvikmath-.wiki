@@ -5,7 +5,7 @@
 > （withe noise is just a type of time series that meet these criteria as below）：
 1.  
 2.  
-3. 
+3.  eg：Yt higher，Yt+1 more likely higher too
 ![image](https://user-images.githubusercontent.com/109273484/198270718-dcb92e40-22ab-4b19-ad2f-8500d9e3d93f.png)
 
 > > some time series not white niose：
