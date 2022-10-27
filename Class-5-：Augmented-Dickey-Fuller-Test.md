@@ -17,6 +17,6 @@ sum up ： Reject H0 ： φ (phi) < 1 , φ2 (phi) < 1 ， model maybe stationary
 
 ![image](https://user-images.githubusercontent.com/109273484/198268274-a37c0ea8-63b2-4543-8267-204a4f883645.png)
 
-eg：  φ (phi)+  φ2 (phi) = 1
+eg：  φ (phi)+  φ2 (phi) = 1 ， ADF statistic < 0 , but p-value >0.5 , can not reject H0, then, not stationary
   
 
