@@ -21,3 +21,12 @@ we predict a model ， we try to use ML model fit part "signal" ， and if we co
 
 
 
+
+## how do we test something  is  white noise？
+
+1. visual test
+2. global vs local test 
+>  calculate mean and variance of entire time， and slice of time， then compare
+3. 
+
+
