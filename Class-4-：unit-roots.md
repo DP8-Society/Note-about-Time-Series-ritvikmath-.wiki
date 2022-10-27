@@ -29,7 +29,7 @@
 ![image](https://user-images.githubusercontent.com/109273484/198221023-e823c092-b8bc-438c-8d5c-2c78b0cd9511.png)
 
 
-> φPhi
+>  φPhi = 1  have unit root is not stationary
 
 
 
