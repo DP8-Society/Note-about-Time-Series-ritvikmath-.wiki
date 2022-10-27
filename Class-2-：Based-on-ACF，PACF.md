@@ -38,5 +38,5 @@ K=2  equal  lag 2
 > any PACF within error band， is no different than zero， AKA insignificant
 >  PACF tell us the [coefficient] of the  St-n  is a good factor in this predict model
 
-> >  this model with use PACF call AR（is a regression auto because they base on themself in the past）
+> >  this model with use PACF call ## **AR**（is a regression auto because they base on themself in the past）
 ![image](https://user-images.githubusercontent.com/109273484/198201532-adea1b6c-1a19-4b62-a645-731c2b5f7fe4.png)
