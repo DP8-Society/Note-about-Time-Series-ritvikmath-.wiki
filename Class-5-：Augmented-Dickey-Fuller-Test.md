@@ -10,8 +10,13 @@ ADF test ：for not ar1 model
 For ADF test ，there have two part coefficient ， φ and βi， 
 
 1.	Do t-test on Phi：
- 
 
-Reject H0 ： φ (phi) < 1 , model stationary
+2.	t test for φ2 (phi)
 
-2.	
+sum up ： Reject H0 ： φ (phi) < 1 , φ2 (phi) < 1 ， model maybe stationary
+
+![image](https://user-images.githubusercontent.com/109273484/198268274-a37c0ea8-63b2-4543-8267-204a4f883645.png)
+
+eg：  φ (phi)+  φ2 (phi) = 1
+  
+
