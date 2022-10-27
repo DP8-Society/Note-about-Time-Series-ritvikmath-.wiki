@@ -26,5 +26,10 @@
 3. 
 (**define unit root**)
 
+![image](https://user-images.githubusercontent.com/109273484/198221023-e823c092-b8bc-438c-8d5c-2c78b0cd9511.png)
+
+
+> φPhi
+
 
 
