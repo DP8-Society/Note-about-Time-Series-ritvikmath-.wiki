@@ -11,3 +11,4 @@
 > > some time series not white niose：
 > > ![image](https://user-images.githubusercontent.com/109273484/198270970-075c080f-0f77-449a-ae37-c7cf857e1e06.png)
 
+> > >  if series white noise，we cannot have done better because** white noise is not  predictable**
