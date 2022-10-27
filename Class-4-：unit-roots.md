@@ -10,4 +10,17 @@
 > > P.S： AR(1) is same as MA(∞)
 > > after conducted， we find Var() and E()
 
-## To find time series is stationary depend on each φPhi
+### To find time series is stationary depend on each φPhi
+
+1. 
+![image](https://user-images.githubusercontent.com/109273484/198218335-44932452-cf8b-46b2-82c7-8e3c85e6db58.png)
+
+-1<φPhi<1 , is stationary
+
+2.
+![image](https://user-images.githubusercontent.com/109273484/198218543-51e7d7ad-6738-415e-9023-4fe6fa1d875e.png)
+
+φPhi>1 is not stationary
+
+
+
