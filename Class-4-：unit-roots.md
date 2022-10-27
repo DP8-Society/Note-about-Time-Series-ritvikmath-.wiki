@@ -23,5 +23,8 @@
 
 > φPhi>1 is not stationary
 
+3. 
+(**define unit root**)
+
 
 
