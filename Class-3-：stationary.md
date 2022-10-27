@@ -3,7 +3,7 @@ the **important of** stationary:
 
 ## outline: 
 1. what ? 
-2. how measure? 
+2. how measure,check for? 
 3. how to make by trick？
 
 
@@ -16,4 +16,15 @@ the **important of** stationary:
 
 ![image](https://user-images.githubusercontent.com/109273484/198204395-03818436-6837-4ff7-831d-42136462c05a.png)
 
-> > > p.s： white noise： mean is zero，std is constant ，no seasonality
+> > > p.s： white noise： mean is zero，std is constant ，no seasonality， then  white noise is stationary*
+
+
+### 2. how to measure,check for? 
+* visually
+* global  vs local test （eg：local mean and global mean separately）
+* statistic test （eg：Augmented Dickey Fuller Test  -   aka  ADF）
+
+
+### 3. how to make by trick？
+> ![image](https://user-images.githubusercontent.com/109273484/198205702-96af6c63-14a3-4f8f-a1a3-fbbaa998aa89.png)
+
