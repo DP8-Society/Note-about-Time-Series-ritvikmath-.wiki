@@ -12,3 +12,12 @@
 > > ![image](https://user-images.githubusercontent.com/109273484/198270970-075c080f-0f77-449a-ae37-c7cf857e1e06.png)
 
 if series white noise，we cannot have done better because **white noise is not  predictable**
+
+## why important？
+
+![image](https://user-images.githubusercontent.com/109273484/198272761-f7eab796-c17b-4079-9aeb-1fdfc363610b.png)
+
+we predict a model ， we try to use ML model fit part "signal" ， and if we could prove our "noise"(resigial) are or colse to white noise, then this's a great model
+
+
+
