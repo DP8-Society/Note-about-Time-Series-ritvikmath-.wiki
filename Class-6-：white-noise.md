@@ -26,7 +26,10 @@ we predict a model ， we try to use ML model fit part "signal" ， and if we co
 
 1. visual test
 2. global vs local test 
->  calculate mean and variance of entire time， and slice of time， then compare
+>  calculate mean and variance of entire time， and slice of that time， then compare
+> >  eg： do a rolling Window， 7 days chunks ， do another  7 days，7 days， just roll， and  calculate the mean and dev ，  those different local ones should match up to  each others， and equal to global one
+> > ![image](https://user-images.githubusercontent.com/109273484/198274809-96aa6770-345e-4833-afff-c00f42d08668.png)
+
 3. 
 
 
