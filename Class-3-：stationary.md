@@ -27,7 +27,7 @@ the **important of** stationary:
 
 ### 3. how to make by trick？
 > ![image](https://user-images.githubusercontent.com/109273484/198205702-96af6c63-14a3-4f8f-a1a3-fbbaa998aa89.png)
->  is no stationary， eran clearly moving up over time in the liner 
+>  is no stationary， mean clearly moving up over time in the liner 
 *  A trick：
 > * create new series Zt from Yt，the man of Zt = beta1， aka the mean of this new series is constant， var also constant，
 > * therefore， new time series **“ Zt ”**  become stationary， and one less data point than  Yt
