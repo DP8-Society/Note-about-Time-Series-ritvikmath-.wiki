@@ -7,3 +7,6 @@ ARIMA use for no stationary ， and “I” is “integrade” ，
 
 >  qt to Zt ， as table below：
 > ![image](https://user-images.githubusercontent.com/109273484/198537292-68c73ee2-7368-4c35-bb78-f3664ef673cd.png)
+
+> why do that？
+> * take  difference， then will become constant ， constant mean over time
