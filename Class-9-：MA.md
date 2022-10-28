@@ -1,3 +1,4 @@
+the avg always moving all about that avg , and always centered at your average.
 
 ## **Example**： take in charge of bring cupcake in dinner：
 
