@@ -8,7 +8,9 @@ when we compress into smaller form：
 > * bring all autoregress term to one side， error term to another
 *  use notation **B** or **L**
 * ![image](https://user-images.githubusercontent.com/109273484/198463880-4fe88db6-883d-4309-8418-8ee14312ded5.png)
-*  “Φ（captial phi）”， “Θ（captial theta）”
+*  instand of  “Φ（captial phi）”， “Θ（captial theta）”
+* > ![image](https://user-images.githubusercontent.com/109273484/198469329-5f0a5911-fbbe-4880-9d07-34cb4cc7561e.png)
+
 
 
 
