@@ -18,4 +18,7 @@ the avg always moving all about that avg , and always centered at your average.
 this table as above is a ** MA1 model** ， **because** we only took one error term into， we want predict volume this mont only  using information of error from last month
 
 
+### with code： how to create AM and how to interpret result
+
+
 
