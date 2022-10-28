@@ -20,5 +20,13 @@ this table as above is a ** MA1 model** ， **because** we only took one error t
 
 ### with code： how to create AM and how to interpret result
 
+![image](https://user-images.githubusercontent.com/109273484/198528125-e53ec393-7c60-4ff7-b3ba-61521307368e.png)
+
+![image](https://user-images.githubusercontent.com/109273484/198528263-ff6f6e07-173d-42d1-91e4-7c556fc1e73e.png)
+
+> FACT: AM2 only could predict next 2 period 
+
+
+
 
 
