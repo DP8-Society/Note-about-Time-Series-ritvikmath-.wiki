@@ -18,3 +18,6 @@ basic one:   AR(p)I(d)MA(q)1
 
 * When we get Zt， need recover at（a sub t）？
 
+do this revise：
+![image](https://user-images.githubusercontent.com/109273484/198578259-ce7580fe-7165-4da5-8d63-21e799729f93.png)
+
