@@ -30,6 +30,8 @@ this table as above is a ** MA1 model** ， **because** we only took one error t
 ### MA and ACF
 * we check AR lags， by PACF
 * we check MA lags， by **ACF** instand
+> prove：MA and ACF：
+> 
 
 
 
