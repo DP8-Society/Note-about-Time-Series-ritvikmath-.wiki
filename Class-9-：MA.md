@@ -15,7 +15,7 @@ the avg always moving all about that avg , and always centered at your average.
 * Et is your error your teacher told you
 * ft is how many you should bring
 
-this table as above is a** MA1 model**， because we only took one error term into
+this table as above is a ** MA1 model** ， because we only took one error term into
 
 
 
