@@ -8,3 +8,8 @@
 
 1. bulid a Zt
 * ![image](https://user-images.githubusercontent.com/109273484/198581133-b23ed10d-5988-4216-9781-0e870431578f.png)
+* after this ， we will **lose entire ** 2015 year（because first Z = y2016-y2015 ）
+
+## seasonality vs cycles
+1. cycle without one year
+2. cycle more unpredictable
