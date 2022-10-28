@@ -12,5 +12,6 @@
 ### ARIMA （p,d,q）(P,D,Q)m
 > next three are kind of just analogues of the first three except in a seasonal context
 
-* m - seasonal factor - the number of periods whitin a year,inour case , is 4 (every 4 time record will repeat the form)
+* m - seasonal factor - the number of periods whitin a year, **in our case** , is 4 (every 4 time record will repeat the form)
+
 
