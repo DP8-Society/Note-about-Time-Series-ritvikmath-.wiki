@@ -27,6 +27,11 @@ this table as above is a ** MA1 model** ， **because** we only took one error t
 > FACT: AM2 only could predict next 2 period 
 
 
+### MA and ACF
+* we check AR lags， by PACF
+* we check MA lags， by **ACF** instand
+
+
 
 
 
