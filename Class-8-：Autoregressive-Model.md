@@ -14,6 +14,7 @@ quantity of milk： Mt ， Mt-1， ....... Mt-n
 
 ## Rolling forecast origin
 ![image](https://user-images.githubusercontent.com/109273484/198518162-666b6ab4-4642-4930-8aea-3e6ad7773030.png)
+* that mean： if you want forecast next 2 month data ， just predict  one a time 
 
 the criteria of residual：
 > no pattern is good
