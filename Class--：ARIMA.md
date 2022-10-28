@@ -10,3 +10,9 @@ ARIMA use for no stationary ， and “I” is “integrade” ，
 
 > why do that？
 > * take  difference， then will become constant ， constant mean over time
+
+basic one:   AR(p)I(d)MA(q)1
+* p d q  is the order of  three part
+* > ARIMA(1,1,1):
+* > ![image](https://user-images.githubusercontent.com/109273484/198544364-099b5233-dfd5-479f-8ff8-80c76d147a14.png)
+
