@@ -6,4 +6,10 @@
 >  you crzay teacher will say you bring wrong **Et** （error term）.
 ![image](https://user-images.githubusercontent.com/109273484/198520934-ac085846-b8e4-442d-89a9-f70b074b9c9f.png)
 
+**view verse into table:**
+* ft hat is your predict cake
+* Et is your error your teacher told you
+* ft is how many you should bring
+
+
 
