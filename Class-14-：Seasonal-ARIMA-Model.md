@@ -12,10 +12,15 @@
 ### ARIMA （p,d,q）(P,D,Q)m
 > next three are kind of just analogues of the first three except in a seasonal context
 
+![image](https://user-images.githubusercontent.com/109273484/198912512-c7b2c0a8-57c9-4270-ab5b-7362026c6a18.png)
+
+
+
 * m - seasonal factor - the number of periods whitin a year, **in our case** , is 4 (every 4 time record will repeat the form)
 
 d - back shift whole time by one period
 
 D - back shift whole time also by four time period because “m”
+
 
 
