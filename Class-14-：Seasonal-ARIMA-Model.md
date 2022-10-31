@@ -1,7 +1,7 @@
 # Seasonal ARIMA Model
 
 * **AR** - predict today base on the value in the past
-* **I** - my time series has up/downward trend so using differency in order to get rid of that to、 make it stationary moving
+* **I** - my time series has up/downward **trend** so using differency in order to get rid of that to、 make it stationary moving （ have trend have to account for）
 * **MA** - using my error from previous to inform my prediction today
 * **S** - seasonality
 
