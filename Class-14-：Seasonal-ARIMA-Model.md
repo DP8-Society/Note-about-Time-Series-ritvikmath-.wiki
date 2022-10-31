@@ -14,4 +14,8 @@
 
 * m - seasonal factor - the number of periods whitin a year, **in our case** , is 4 (every 4 time record will repeat the form)
 
+d - back shift whole time by one period
+
+D - back shift whole time also by four time period because “m”
+
 
